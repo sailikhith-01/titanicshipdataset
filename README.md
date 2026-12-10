@@ -54,12 +54,6 @@ The notebook:
 
 The notebook's recorded RMSE is approximately `0.4727`. RMSE is an error measure, not an accuracy percentage.
 
-## Execution note
 
-Before rerunning the notebook, update the missing-value cells to avoid assigning the return value of `fillna` when using `inplace=True`. For example:
-
-```python
-X_Train["Age"] = X_Train["Age"].fillna(X_Train["Age"].median())
-```
 
 Use the same pattern for the other columns being imputed.
