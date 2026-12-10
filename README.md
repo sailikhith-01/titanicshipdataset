@@ -9,7 +9,7 @@ This project explores the Titanic passenger dataset and trains a logistic regres
 
 ## Requirements
 
-- Python 3.9 or later
+- Python 3.11 or later
 - Jupyter Notebook
 - pandas
 - NumPy
